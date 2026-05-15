@@ -1,0 +1,20 @@
+# Environments
+venv/
+env/
+.env
+.venv
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Project Specific
+*.pcap
+capture.pcap
+test_traffic.pcap
+
+# OS generated files
+.DS_Store
+Thumbs.db
